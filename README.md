@@ -1,1 +1,1 @@
-# b2apk
+# obfi-b2apk-builder
